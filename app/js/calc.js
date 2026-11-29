@@ -52,7 +52,7 @@ export function budgetRows(state, key) {
         budget: category.budget,
         remaining: category.budget - spent,
         ratio,
-        status: ratio > 1 ? 'over' : ratio > 0.85 ? 'tight' : 'ok',
+        status: ratio > 1 ? 'over' : ratio > 0.85 && ratio < 0.999 ? 'tight' : 'ok',
       };
     })
     .sort((a, b) => b.spent - a.spent);
