@@ -23,7 +23,14 @@ const must = (condition, label) => {
   if (!condition) throw new Error(`FAIL ${label}`);
   ok(label);
 };
-const ledger = () => page.evaluate(() => JSON.parse(localStorage.getItem('hearth.household.v1')));
+const ledger = async () => {
+  const data = await page.evaluate(() => {
+    const raw = localStorage.getItem('hearth.household.v1');
+    return raw ? JSON.parse(raw) : null;
+  });
+  if (!data || !Array.isArray(data.transactions)) throw new Error('FAIL the household is not in localStorage');
+  return data;
+};
 const moneyToNumber = (text) => Number(String(text).replace(/[^0-9.-]+/g, ''));
 
 await page.goto(`${base}/#/overview`, { waitUntil: 'networkidle' });

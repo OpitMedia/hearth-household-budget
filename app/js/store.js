@@ -9,6 +9,9 @@ const STORAGE_KEY = 'hearth.household.v1';
 
 let state = load();
 const listeners = new Set();
+// Write the sample household on the very first visit, so a reload shows the same three months even
+// before the household changes anything.
+persist();
 
 function load() {
   try {
