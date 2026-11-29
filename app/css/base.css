@@ -296,6 +296,7 @@ img { max-width: 100%; }
   .btn span { display: none; }
   .btn-primary { padding: 10px 13px; }
   .btn-primary svg { width: 17px; height: 17px; }
+  .kpi-spark { display: none; }
 
   .tabbar {
     position: fixed;

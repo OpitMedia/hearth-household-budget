@@ -9,7 +9,7 @@ export const CATEGORIES = [
   { id: 'housing', name: 'Housing', color: '#1d5a43', budget: 2150 },
   { id: 'groceries', name: 'Groceries', color: '#5f8a5a', budget: 950 },
   { id: 'dining', name: 'Dining out', color: '#c4893f', budget: 400 },
-  { id: 'transport', name: 'Transport', color: '#4a6c8c', budget: 260 },
+  { id: 'transport', name: 'Transport', color: '#4a6c8c', budget: 500 },
   { id: 'utilities', name: 'Utilities', color: '#7b6ea8', budget: 400 },
   { id: 'childcare', name: 'Childcare', color: '#b0603f', budget: 1180 },
   { id: 'insurance', name: 'Insurance', color: '#6f7f66', budget: 240 },
@@ -24,7 +24,7 @@ export const CATEGORIES = [
 
 export const INCOME_SOURCES = [
   { id: 'alex', name: 'Northline Design Co.', person: 'Alex', amount: 4750, day: 1 },
-  { id: 'priya', name: 'Cedar Health', person: 'Priya', amount: 2980, day: 25 },
+  { id: 'priya', name: 'Cedar Health', person: 'Priya', amount: 2980, day: 3 },
   { id: 'freelance', name: 'Ridgeway Studio', person: 'Alex', amount: 420, day: 14 },
 ];
 

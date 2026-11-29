@@ -285,13 +285,13 @@ img { max-width: 100%; }
   .topbar {
     flex-direction: column;
     align-items: flex-start;
-    gap: 14px;
-    padding: 20px 18px 14px;
+    gap: 12px;
+    padding: 16px 16px 10px;
   }
   .topbar-actions { width: 100%; justify-content: space-between; }
-  .view { padding: 0 18px 96px; }
-  .page-head h1 { font-size: 27px; }
-  .page-sub { font-size: 12.5px; }
+  .view { padding: 0 16px 96px; }
+  .page-head h1 { font-size: 26px; }
+  .page-sub { font-size: 12px; margin-top: 3px; }
   .month-label { min-width: 112px; font-size: 12px; }
   .btn span { display: none; }
   .btn-primary { padding: 10px 13px; }

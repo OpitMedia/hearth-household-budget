@@ -66,7 +66,7 @@ export function render(state, today) {
           <p class="label">Spent this month</p>
           <p class="figure">${money(summary.expenses)}</p>
           <div class="kpi-foot">
-            <span class="delta ${spentDelta > 0.02 ? 'down' : 'up'}">${spentDelta > 0 ? '▲' : '▼'} ${pct(Math.abs(spentDelta), 0)} vs ${previousKey.slice(5)}</span>
+            <span class="delta ${spentDelta > 0.02 ? 'down' : 'up'}">${spentDelta > 0 ? '▲' : '▼'} ${pct(Math.abs(spentDelta), 0)} vs ${monthLabel(new Date(today.getFullYear(), today.getMonth() - 1, 1), true).slice(0, 3)}</span>
             ${sparkline(monthTrend(state, 'total', today), '#1d5a43')}
           </div>
         </article>
