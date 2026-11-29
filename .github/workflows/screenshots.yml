@@ -1,6 +1,6 @@
 # Opens the site in a real desktop Chromium on an Ubuntu 24.04 runner (under Xvfb, not the headless
 # shell), drives every control in tools/smoke.mjs, then writes the screenshots the entry is judged on.
-name: capture
+name: screenshots
 
 on:
   workflow_dispatch:
@@ -53,4 +53,19 @@ jobs:
           MAKEFUN_OUTPUT_DIR=out node main.ts
           ls -la out
 
+      - name: Keep the screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: screenshots/*.jpg
+          if-no-files-found: error
 
+      - name: Keep the deliverables
+        uses: actions/upload-artifact@v4
+        with:
+          name: deliverables
+          path: |
+            out/dossier.json
+            out/app/**
+            out/screenshots/**
+          if-no-files-found: error
