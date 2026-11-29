@@ -137,7 +137,7 @@ export function render(state, today) {
                   .map((tx) => {
                     const category = categoryById(state, tx.category);
                     return `<tr data-edit-tx="${esc(tx.id)}" style="cursor:pointer">
-                      <td><div class="payee">${payeeMark(tx.payee, category.color)}<div><div class="payee-name">${esc(tx.payee)}</div><div class="payee-note">${esc(tx.account === 'card' ? 'Hearth card' : tx.account === 'checking' ? 'Checking' : 'Savings')}</div></div></div></td>
+                      <td><div class="payee">${payeeMark(tx.payee, category.color)}<div><div class="payee-name">${esc(tx.payee)}</div><div class="payee-note">${esc(tx.account === 'card' ? 'Larder card' : tx.account === 'checking' ? 'Checking' : 'Savings')}</div></div></div></td>
                       <td class="hide-sm"><span class="cat"><i class="cat-dot" style="background:${category.color}"></i>${esc(tx.type === 'income' ? 'Income' : tx.type === 'transfer' ? 'Transfer' : category.name)}</span></td>
                       <td class="hide-sm muted">${dayLabel(tx.date)}</td>
                       <td class="right amount ${tx.type === 'expense' ? 'out' : 'in'}">${tx.type === 'expense' ? '−' : '+'}${money(tx.amount, true)}</td>

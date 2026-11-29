@@ -32,7 +32,7 @@ export const ACCOUNTS = [
   { id: 'checking', name: 'Everyday checking', short: 'Checking', kind: 'checking', balance: 5940 },
   { id: 'savings', name: 'High-yield savings', short: 'Savings', kind: 'savings', balance: 12350 },
   { id: 'emergency', name: 'Emergency fund', short: 'Emergency', kind: 'savings', balance: 11750 },
-  { id: 'card', name: 'Hearth card', short: 'Card', kind: 'credit', balance: -1180 },
+  { id: 'card', name: 'Larder card', short: 'Card', kind: 'credit', balance: -1180 },
 ];
 
 export const BILLS = [

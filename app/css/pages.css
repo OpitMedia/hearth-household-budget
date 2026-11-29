@@ -1,4 +1,4 @@
-/* Hearth — page layouts: overview, transactions, budget, goals, bills, forecast. */
+/* Larder — page layouts: overview, transactions, budget, goals, bills, forecast. */
 
 /* ---------- overview ---------- */
 .overview-grid { display: flex; flex-direction: column; gap: 14px; }

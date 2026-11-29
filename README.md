@@ -1,6 +1,6 @@
-# Hearth
+# Larder
 
-A household budget that reads like a kitchen table, not a spreadsheet. Hearth keeps one family's
+A household budget that reads like a kitchen table, not a spreadsheet. Larder keeps one family's
 ledger, envelopes, bills, savings goals and cash-flow forecast in a single page that runs from its own
 files in a browser, on a desktop and on a phone, with no build step and no network request.
 

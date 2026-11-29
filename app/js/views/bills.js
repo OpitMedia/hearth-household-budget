@@ -38,7 +38,7 @@ export function render(state, today) {
         <div class="meta">${bill.days === 0 ? 'Due today' : bill.days === 1 ? 'Due tomorrow' : `Due in ${bill.days} days`} · ${esc(category.name)} · ${esc(bill.note)}</div>
       </div>
       <div class="bill-meta-col"><span class="chip" style="background:${category.color}14;border-color:${category.color}33;color:${category.color}">${esc(category.name)}</span></div>
-      <div class="bill-meta-col tiny muted">${esc(bill.account === 'card' ? 'Hearth card' : 'Checking')}</div>
+      <div class="bill-meta-col tiny muted">${esc(bill.account === 'card' ? 'Larder card' : 'Checking')}</div>
       <div class="row" style="gap:10px;justify-content:flex-end">
         <span class="bill-amt">${money(bill.amount)}</span>
         <button class="btn btn-ghost btn-sm" type="button" data-pay="${esc(bill.id)}">${icon('check')} Mark paid</button>

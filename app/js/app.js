@@ -1,4 +1,4 @@
-// Hearth's entry point: it picks the view for the current hash, paints the page frame, and wires
+// Larder's entry point: it picks the view for the current hash, paints the page frame, and wires
 // the controls that every view shares (month, add transaction, edit from a row).
 
 import { monthKey, monthLabel } from './money.js';
@@ -42,7 +42,7 @@ function render({ keepScroll = false } = {}) {
   titleNode.textContent = meta.title;
   eyebrowNode.textContent = meta.eyebrow;
   subNode.textContent = meta.sub;
-  document.title = `${meta.title} · Hearth`;
+  document.title = `${meta.title} · Larder`;
 
   const date = monthDate(key);
   monthNode.textContent = monthLabel(date);
@@ -106,7 +106,7 @@ document.querySelector('.household-card').addEventListener('click', () => {
     submitLabel: 'Close',
     body: `
       <p style="font-size:13px;line-height:1.6;color:var(--ink-2);margin-bottom:10px">
-        Hearth runs entirely from its own files. The ledger, budgets and goals are stored in this
+        Larder runs entirely from its own files. The ledger, budgets and goals are stored in this
         browser's local storage and never leave the device; there is no account, no sync and no request
         to any server.
       </p>

@@ -15,7 +15,7 @@ export const meta = {
 let filters = { search: '', type: 'all', category: 'all', account: 'all' };
 let limit = 14;
 
-const ACCOUNT_NAMES = { checking: 'Checking', savings: 'Savings', emergency: 'Emergency', card: 'Hearth card' };
+const ACCOUNT_NAMES = { checking: 'Checking', savings: 'Savings', emergency: 'Emergency', card: 'Larder card' };
 
 function matches(state, tx) {
   if (filters.type !== 'all' && tx.type !== filters.type) return false;

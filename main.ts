@@ -1,4 +1,4 @@
-// Hearth, a household budget site (Node 22, standard library only): the site is this directory's app/ folder, plain
+// Larder, a household budget site (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
 // from beside this file to /output and writes /output/dossier.json, the summary the judge reads (your screenshots, the
