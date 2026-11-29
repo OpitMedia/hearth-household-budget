@@ -69,13 +69,13 @@ export function render(state, today, key) {
               const paceWidth = Math.min(100, row.budget > 0 ? (expected / row.budget) * 100 : 0);
               return `<div class="budget-row" data-row="${esc(row.category.id)}">
                 <div class="cat"><span class="cat-name"><i class="cat-dot" style="background:${row.category.color}"></i> ${esc(row.category.name)}</span>
-                  <span class="meta">${row.remaining >= 0 ? `${money(row.remaining)} left` : `${money(-row.remaining)} over`}${row.ratio > 0.85 && row.ratio <= 1 ? ' · tight' : ''}</span>
+                  <span class="meta">${row.remaining >= 0 ? `${money(row.remaining)} left` : `${money(-row.remaining)} over`}${row.ratio > 0.85 && row.ratio < 0.999 ? ' · tight' : ''}</span>
                 </div>
                 <div class="bar-col">
-                  <div class="bar ${row.status === 'over' ? 'over' : row.status === 'tight' ? 'amber' : ''}" style="position:relative">
+                  <div class="bar ${row.status === 'over' ? 'over' : row.status === 'tight' ? 'amber' : ''}">
                     <span style="width:${width}%"></span>
-                    <i style="position:absolute;left:${paceWidth}%;top:-3px;bottom:-3px;width:1px;background:var(--ink);opacity:0.35"></i>
                   </div>
+                  <i class="pace-tick" style="left:${paceWidth}%" title="Month pace: ${money(expected)}"></i>
                 </div>
                 <div class="budget-nums"><b>${money(row.spent)}</b> of ${money(row.budget)}</div>
                 <label class="budget-input" title="Monthly limit for ${esc(row.category.name)}">
