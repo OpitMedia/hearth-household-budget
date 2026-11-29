@@ -1,5 +1,6 @@
 [
-  { "file": "1-recipes.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "2-recipe.jpg", "path": "#/recipe/lemon-chickpea-pasta", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "3-recipe-phone.jpg", "path": "#/recipe/black-bean-tacos", "viewport": { "width": 390, "height": 844 } }
+  { "file": "1-overview.jpg", "path": "#/overview", "viewport": { "width": 1280, "height": 800 }, "shows": "the dashboard: month status, four key figures, spending pace, category ring, latest activity, bills, goals and accounts" },
+  { "file": "2-transactions.jpg", "path": "#/transactions", "viewport": { "width": 1280, "height": 800 }, "shows": "the ledger: search and filters, month totals, and every entry with edit and delete" },
+  { "file": "3-budget.jpg", "path": "#/budget", "viewport": { "width": 1280, "height": 800 }, "shows": "fourteen editable envelopes with spent, remaining and pace, the plan split, and the month's reading" },
+  { "file": "4-phone.jpg", "path": "#/overview", "viewport": { "width": 390, "height": 844 }, "shows": "the same dashboard on a phone: stacked figures, tab bar and a readable chart" }
 ]

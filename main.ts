@@ -1,14 +1,12 @@
-// A working best-site-01 entry (Node 22, standard library only): the site is this directory's app/ folder, plain
+// Hearth, a household budget site (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
 // from beside this file to /output and writes /output/dossier.json, the summary the judge reads (your screenshots, the
 // first load's files and bytes, and your source), with the vendored make.fun library. Leave vendor/makefun-frontend.ts
 // as it is: the scorer requires dossier.json to be byte for byte what its own copy writes.
 //
-// A starting point, not a winner: a plain recipe collection, a list of recipes and a page for each. Build the site the
-// brief asks for in app/ (its content, ease of use, a phone layout, its look), put 3 or 4 PNG or JPEG screenshots of
-// it running in screenshots/ (the first by name is the cover; one may be a 390 x 844 phone view; shots.json says which
-// views this starter's were taken of), and run it.
+// screenshots/ holds four JPEGs taken by tools/capture.mjs in desktop Chromium under Xvfb; the first by name is the
+// cover and the fourth is a 390 x 844 phone view. shots.json says which view each one shows.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
