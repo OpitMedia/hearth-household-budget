@@ -1,0 +1,69 @@
+name: capture-v1
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'tools/**'
+      - 'shots.json'
+      - '.github/workflows/capture.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y > /dev/null
+          npm install playwright@1.49.1 --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Serve the site
+        run: |
+          node serve.ts --port 8080 > /tmp/serve.log 2>&1 &
+          sleep 2
+          cat /tmp/serve.log
+          curl -fsS http://127.0.0.1:8080/index.html > /dev/null
+
+      - name: Interaction tests
+        run: xvfb-run -a node tools/smoke.mjs http://127.0.0.1:8080
+
+      - name: Capture the screenshots
+        run: |
+          xvfb-run -a node tools/capture.mjs http://127.0.0.1:8080
+          ls -la screenshots
+
+      - name: Build the hand-in
+        run: |
+          mkdir -p out
+          MAKEFUN_OUTPUT_DIR=out node main.ts
+          ls -la out
+
+      - name: Keep the screenshots
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: screenshots/*.jpg
+          if-no-files-found: error
+
+      - name: Keep the deliverables
+        uses: actions/upload-artifact@v4
+        with:
+          name: deliverables
+          path: |
+            out/dossier.json
+            out/app/**
+            out/screenshots/**
+          if-no-files-found: error
