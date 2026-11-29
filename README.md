@@ -4,7 +4,11 @@ A household budget that reads like a kitchen table, not a spreadsheet. Hearth ke
 ledger, envelopes, bills, savings goals and cash-flow forecast in a single page that runs from its own
 files in a browser, on a desktop and on a phone, with no build step and no network request.
 
-Built with Freebuff for [make.fun](https://make.fun)'s *Make the best household budget site* bounty.
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/OpitMedia/hearth-household-budget/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/OpitMedia/hearth-household-budget/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+
+Built with Freebuff for [make.fun](https://make.fun)'s *Make the best household budget site* bounty — see the [bounty page](https://make.fun/bounty/best-household-budget-site-20261126-1457).
 
 ## What is inside
 
