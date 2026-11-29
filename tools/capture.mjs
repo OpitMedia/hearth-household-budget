@@ -3,6 +3,7 @@
 // screenshots. Run: xvfb-run -a node tools/capture.mjs http://127.0.0.1:8080
 
 import { readFileSync, mkdirSync, statSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
 
 const base = process.argv[2] ?? 'http://127.0.0.1:8080';
@@ -40,7 +41,7 @@ for (const shot of shots) {
   if (!text || text.trim().length < 400) problems.push(`${shot.file}: the view painted too little text`);
   if (/undefined|NaN|\\$NaN/.test(text)) problems.push(`${shot.file}: the page shows undefined or NaN`);
 
-  const file = new URL(shot.file, outDir);
+  const file = fileURLToPath(new URL(shot.file, outDir));
   await page.screenshot({ path: file, type: 'jpeg', quality: 82, fullPage: false });
   const bytes = statSync(file).size;
   if (bytes > 262144) problems.push(`${shot.file}: ${bytes} bytes, over the 256 KiB screenshot cap`);
